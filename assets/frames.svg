@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 160" fill="none">
+  <title>Frames in motion</title>
+  <defs>
+    <linearGradient id="film" x1=".1" y1="0" x2=".85" y2="1">
+      <stop stop-color="#ffc1a0" stop-opacity=".64"/><stop offset=".52" stop-color="#ffe1cd" stop-opacity=".9"/><stop offset="1" stop-color="#ffb7a9" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#ff754a"/><stop offset="1" stop-color="#ffa689"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#ffa05b"/><stop offset="1" stop-color="#ed4937"/>
+    </linearGradient>
+    <linearGradient id="air">
+      <stop stop-color="#fa7045" stop-opacity="0"/><stop offset=".4" stop-color="#fa7045"/><stop offset="1" stop-color="#ff9b72" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#air)" stroke-linecap="round" stroke-width="2">
+    <path d="M4 117Q123 18 281 42" opacity=".24"/>
+    <path d="M24 143Q121 78 256 86" opacity=".53"/>
+    <path d="M70 151T255 126" opacity=".31"/>
+  </g>
+    <g transform="translate(81 92) rotate(-13) scale(0.5)" opacity="0.13">
+      <rect x="-77" y="-49" width="154" height="98" rx="13" fill="url(#film)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M-65 -23V-31Q-65 -37 -59 -37H-50M50 -37H59Q65 -37 65 -31V-23M65 23V31Q65 37 59 37H50M-50 37H-59Q-65 37 -65 31V23" stroke="#ff7553" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+      
+    </g>
+    <g transform="translate(117 80) rotate(-11) scale(0.64)" opacity="0.21">
+      <rect x="-77" y="-49" width="154" height="98" rx="13" fill="url(#film)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M-65 -23V-31Q-65 -37 -59 -37H-50M50 -37H59Q65 -37 65 -31V-23M65 23V31Q65 37 59 37H50M-50 37H-59Q-65 37 -65 31V23" stroke="#ff7553" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+      
+    </g>
+    <g transform="translate(156 69) rotate(-8) scale(0.78)" opacity="0.32">
+      <rect x="-77" y="-49" width="154" height="98" rx="13" fill="url(#film)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M-65 -23V-31Q-65 -37 -59 -37H-50M50 -37H59Q65 -37 65 -31V-23M65 23V31Q65 37 59 37H50M-50 37H-59Q-65 37 -65 31V23" stroke="#ff7553" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+      
+    </g>
+    <g transform="translate(200 64) rotate(-4) scale(0.9)" opacity="0.44">
+      <rect x="-77" y="-49" width="154" height="98" rx="13" fill="url(#film)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M-65 -23V-31Q-65 -37 -59 -37H-50M50 -37H59Q65 -37 65 -31V-23M65 23V31Q65 37 59 37H50M-50 37H-59Q-65 37 -65 31V23" stroke="#ff7553" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+      
+    </g>
+    <g transform="translate(247 67) rotate(1) scale(0.97)" opacity="0.65">
+      <rect x="-77" y="-49" width="154" height="98" rx="13" fill="url(#film)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M-65 -23V-31Q-65 -37 -59 -37H-50M50 -37H59Q65 -37 65 -31V-23M65 23V31Q65 37 59 37H50M-50 37H-59Q-65 37 -65 31V23" stroke="#ff7553" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+      
+    </g>
+    <g transform="translate(300 78) rotate(6) scale(1)" opacity="1">
+      <rect x="-77" y="-49" width="154" height="98" rx="13" fill="url(#film)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M-65 -23V-31Q-65 -37 -59 -37H-50M50 -37H59Q65 -37 65 -31V-23M65 23V31Q65 37 59 37H50M-50 37H-59Q-65 37 -65 31V23" stroke="#ff7553" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+      <path d="M-14 -20 Q-14 -26 -8 -23L24 -4Q30 0 24 4 L-8 23 Q-14 26 -14 20Z" fill="url(#play)"/>
+    </g>
+  <g fill="#ff7958">
+    <path opacity=".85" d="M399 49C401 37 403 35 414 33C403 31 401 29 399 17C397 29 395 31 384 33C395 35 397 37 399 49Z"/>
+    <path opacity=".61" d="M421 63C422 57 423 56 429 55C423 54 422 53 421 47C420 53 419 54 413 55C419 56 420 57 421 63Z"/>
+  </g>
+</svg>
